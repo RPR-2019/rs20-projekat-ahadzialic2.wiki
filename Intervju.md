@@ -4,4 +4,4 @@
 4. Da li aplikacija treba imati finalni iznos računa i ako da šta bi se pored ukupne cijene trebalo nalaziti na računu?
 5. Da li aplikacija treba da ima opciju kojom se odabire vrsta plaćanja (debitna kartica, paypal, keš itd)?
 6. Šta biste voljeli vidjeti na početnom prozoru aplikacije?
-7. Da li aplikacija treba da bude klasičan web shop gdje korisnik odabire artikle ili se obrađuje kupoprodaja na neki drugi način?
+7. Da li aplikacija treba da bude kao klasičan shop gdje korisnik odabire artikle ili se obrađuje kupoprodaja na neki drugi način slično aplikacijama koje se koriste kod nas u supermarketima?
