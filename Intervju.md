@@ -5,3 +5,13 @@
 5. Da li aplikacija treba da ima opciju kojom se odabire vrsta plaćanja (debitna kartica, paypal, keš itd)?
 6. Šta biste voljeli vidjeti na početnom prozoru aplikacije?
 7. Da li aplikacija treba da bude kao klasičan shop gdje korisnik odabire artikle ili se obrađuje kupoprodaja na neki drugi način slično aplikacijama koje se koriste kod nas u supermarketima?
+
+### Odgovori na pitanja:
+
+1. Aplikacija ne treba biti ograničena na neku vrstu robe, treba biti univerzalna.
+2. Da, korisnik treba imati pregled svih kupljenih artikala.
+3. Aplikacija treba biti neka light verzija OLX, gdje korisnik može pregledati šta drugi korisnici nude/prodaju. Samim tim svaki korisnik ima mogućnost dodavanja neke svoje robe za prodaju.
+4. Svaki artikal se kupuje odvojeno. Prije nego što korisnik kupi artikal, potrebno je napraviti neki vid pregleda kupovine i potvrda iste, kako bi korisnik bio siguran da nije napravio grešku. Osim toga omogućite korisniku odabir dostave artikla i sl.
+5. Da, korisnik može imati razne mogućnosti plaćanja.
+6. Na početnom prozoru neka se nalaze najnoviji ponuđeni artikli.
+7. Odgovor imate u prethodnim odgovorima.
